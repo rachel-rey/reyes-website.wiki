@@ -1,0 +1,1 @@
+Currently using Supabase which an open-source, cloud-based backend-as-a-service (BaaS) that simplifies app development by offering essential backend components like a PostgreSQL database, user authentication, real-time data capabilities, file storage, and serverless functions. 
